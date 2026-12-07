@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "packId": "kirklands-rpg",
   "packName": "Kirklands - RPG Edition",
-  "packVersion": "1.0.0",
-  "updatedAtUtc": "2026-12-07T15:42:04Z",
+  "packVersion": "2.0.0",
+  "updatedAtUtc": "2026-12-07T18:04:04Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
   "neoforgeInstallerUrl": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -11,13 +11,13 @@
   "serverAddress": "68.155.155.56:25565",
   "discordUrl": "https://discord.gg/ppdjjN8y5H",
   "recommendedRamMb": 6144,
-  "launcherVersion": "1.9.0",
-  "launcherDownloadUrl": "https://github.com/Axxtrial/launcher-repo/releases/download/v1.9.0/KirklandsLauncher.exe",
-  "launcherSha256": "e63129319fc7551ab1d49686286ea5f7e1d5dbf741f3a187126e69ef1c3e96dd",
-  "launcherDeltaUrl": "https://github.com/Axxtrial/launcher-repo/releases/download/v1.9.0/KirklandsLauncher.kld",
-  "launcherDeltaBaseSha256": "00c5ee0ab322ec7aa3fe0c1bd855502b17887f423fe941c32ac24996068dfa6b",
-  "launcherDeltaTargetSha256": "e63129319fc7551ab1d49686286ea5f7e1d5dbf741f3a187126e69ef1c3e96dd",
-  "launcherReleaseNotes": "Inicio ultrarrápido (<1s): CheckUpdater corre primero y en paralelo con detección de cuentas, ping al servidor y galería; omite el auto-sync pesado cuando hay una actualización pendiente.",
+  "launcherVersion": "2.0.0",
+  "launcherDownloadUrl": "https://github.com/Axxtrial/launcher-repo/releases/download/v2.0.0/KirklandsLauncher.exe",
+  "launcherSha256": "1f9752460b54be4e63173c4d8d2854940bbeaad1505b271f1f7ea8c59a29dd59",
+  "launcherDeltaUrl": "https://github.com/Axxtrial/launcher-repo/releases/download/v2.0.0/KirklandsLauncher.kld",
+  "launcherDeltaBaseSha256": "e63129319fc7551ab1d49686286ea5f7e1d5dbf741f3a187126e69ef1c3e96dd",
+  "launcherDeltaTargetSha256": "1f9752460b54be4e63173c4d8d2854940bbeaad1505b271f1f7ea8c59a29dd59",
+  "launcherReleaseNotes": "Kirklands 2.0: Jugadores conectados en vivo (clic en En línea), insignia Passkey Auto-Login, diagnóstico rápido de red (⚡ Red), pre-descarga de mods, System Tray, Pantalla de Título 2.0 con reconexión rápida, y FerriteCore (-35% RAM) + Dynamic FPS.",
   "currentPhase": 1,
   "currentPhaseName": "Fase 1 — Era de Andesita",
   "discordClientId": "",
@@ -32,8 +32,8 @@
     {
       "badge": "NEW",
       "badgeColor": "copper",
-      "title": "Inicio Personalizado + Mapa Xaero",
-      "summary": "Unete a Kirklands en 1 clic desde el nuevo menu de Minecraft y ve aliados con senal activa directo en Xaero.",
+      "title": "Kirklands 2.0 + Menos RAM",
+      "summary": "FerriteCore (-35% RAM), Dynamic FPS, Reconexion rapida en 1 clic, jugadores online en vivo y diagnostico de red en el launcher.",
       "date": "Actualizacion"
     },
     {
@@ -473,6 +473,16 @@
       "size": 24859622,
       "sha1": "249a5bdd0e8622b8a11f88758e6f5fd5fda036a3",
       "sha256": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05",
+      "source": "modrinth"
+    },
+    {
+      "id": "dynamic-fps",
+      "filename": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "relativeUrl": "",
+      "size": 220193,
+      "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+      "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
       "source": "modrinth"
     },
     {
@@ -1230,9 +1240,9 @@
       "filename": "kirklands_core-1.0.0.jar",
       "url": "",
       "relativeUrl": "files/mods/kirklands_core-1.0.0.jar",
-      "size": 231120,
-      "sha1": "fecf50e38507b255c231b498d97ec974c2660ed6",
-      "sha256": "926d2b92767cd90a99814341eb92333f077c91b7c23ccce312290e1288c90383",
+      "size": 232554,
+      "sha1": "d8279f64c5d5be7e2d37c05f50bc10bc02a70aec",
+      "sha256": "29fc850756c0a247e7ef3041121b21109b0a34cecd609c9439a4acf1100a2a96",
       "source": "repo"
     }
   ],

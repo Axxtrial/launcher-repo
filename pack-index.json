@@ -3,7 +3,7 @@
   "packId": "kirklands-rpg",
   "packName": "Kirklands - RPG Edition",
   "packVersion": "1.0.0",
-  "updatedAtUtc": "2026-12-07T04:21:37Z",
+  "updatedAtUtc": "2026-12-07T15:42:04Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
   "neoforgeInstallerUrl": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -39,8 +39,8 @@
     {
       "badge": "AUTH",
       "badgeColor": "emerald",
-      "title": "MixAuth + Bovedas Seguras",
-      "summary": "Premium directo, No-Premium con /register y bovedas seguras desde /boveda en Villa Kirklands o con el Banquero.",
+      "title": "Auto-Login Seguro + Bovedas",
+      "summary": "Entra 1 vez con /login y tu PC queda vinculada con llave Ed25519 (sin volver a escribir clave). Bovedas seguras en /boveda.",
       "date": "Sistema"
     }
   ],
@@ -1230,9 +1230,9 @@
       "filename": "kirklands_core-1.0.0.jar",
       "url": "",
       "relativeUrl": "files/mods/kirklands_core-1.0.0.jar",
-      "size": 200503,
-      "sha1": "348bce5084b5b2bed500332122540bb94a043c05",
-      "sha256": "c18d86743d953129f18c44cf055088f89aa6bd6097843b6736612918f2c5fce6",
+      "size": 231120,
+      "sha1": "fecf50e38507b255c231b498d97ec974c2660ed6",
+      "sha256": "926d2b92767cd90a99814341eb92333f077c91b7c23ccce312290e1288c90383",
       "source": "repo"
     }
   ],

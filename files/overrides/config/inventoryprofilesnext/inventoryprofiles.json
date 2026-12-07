@@ -1,0 +1,14 @@
+{
+  "Features": {
+    "enable_auto_refill": {
+      "value": false
+    }
+  },
+  "Hotkeys": {
+    "sort_inventory": {
+      "main": {
+        "keys": "LEFT_ALT,R"
+      }
+    }
+  }
+}

@@ -1240,9 +1240,9 @@
       "filename": "kirklands_core-1.0.0.jar",
       "url": "",
       "relativeUrl": "files/mods/kirklands_core-1.0.0.jar",
-      "size": 252458,
-      "sha1": "2b3a89105730df21929ede40e0fd21a60dbeb145",
-      "sha256": "3aeefe0458e8f9a750b0e5a3da1612f6812861b98b465ac64a96471eb9af95e3",
+      "size": 250570,
+      "sha1": "b6e4b5504a78f7c351054e3656477db603f11b0c",
+      "sha256": "5571fe47fe215082b188ff3bc41c7327ce47385c0966aa5c47e41b6e83202aa3",
       "source": "repo"
     }
   ],

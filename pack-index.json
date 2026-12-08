@@ -17,16 +17,16 @@
   "launcherDeltaUrl": "https://github.com/Axxtrial/launcher-repo/releases/download/v2.0.1/KirklandsLauncher.kld",
   "launcherDeltaBaseSha256": "1f9752460b54be4e63173c4d8d2854940bbeaad1505b271f1f7ea8c59a29dd59",
   "launcherDeltaTargetSha256": "0bcea3c1f7f131f9b60183678367209b64b09485b49b0ba845c1454595e757c1",
-  "launcherReleaseNotes": "Ahora abre Minecraft directamente siempre por defecto (1 clic + Auto-Login Passkey, sin abrir el Launcher Oficial) y actualiza los mods 100% automáticamente al iniciar.",
+  "launcherReleaseNotes": "Ahora abre Minecraft directamente siempre por defecto (1 clic + Auto-Login Passkey, sin abrir el Launcher Oficial) y actualiza los mods 100% autom\u00e1ticamente al iniciar.",
   "currentPhase": 1,
-  "currentPhaseName": "Fase 1 — Era de Andesita",
+  "currentPhaseName": "Fase 1 \u2014 Era de Andesita",
   "discordClientId": "",
   "news": [
     {
       "badge": "F1",
       "badgeColor": "brass",
       "title": "Fase 1 Activa: Era de Andesita",
-      "summary": "Create base, exploracion de mazmorras y Villa Kirklands. Laton, Nether y Aeronautics se desbloquearan en Fases 2–4.",
+      "summary": "Create base, exploracion de mazmorras y Villa Kirklands. Laton, Nether y Aeronautics se desbloquearan en Fases 2\u20134.",
       "date": "Fase Actual"
     },
     {
@@ -1240,9 +1240,9 @@
       "filename": "kirklands_core-1.0.0.jar",
       "url": "",
       "relativeUrl": "files/mods/kirklands_core-1.0.0.jar",
-      "size": 263918,
-      "sha1": "bb9f013e4116951f9e0e28b669530c38194ceb1c",
-      "sha256": "e34176f22455b8511c0072102f511afe5bda97d050c9c73a9da0a57060b55d54",
+      "size": 246764,
+      "sha1": "db97d32448d067e45d6d601ecdc360075b856dde",
+      "sha256": "7b826d1f4d5eb72486ea016604a5f65e1f0723a8bab001d0cc3c6a0a98ad9d18",
       "source": "repo"
     }
   ],

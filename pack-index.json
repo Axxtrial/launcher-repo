@@ -3,7 +3,7 @@
   "packId": "kirklands-rpg",
   "packName": "Kirklands - RPG Edition",
   "packVersion": "2.0.0",
-  "updatedAtUtc": "2026-12-09T05:19:09Z",
+  "updatedAtUtc": "2026-12-09T06:06:24Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
   "neoforgeInstallerUrl": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -1271,99 +1271,99 @@
     {
       "targetPath": "config/neat-client.toml",
       "relativeUrl": "files/overrides/config/neat-client.toml",
-      "size": 2828,
-      "sha256": "193257e36263822f138c3075fc2c50fda3d6e9b6b576b7b35d5ac7fda85acf3b",
+      "size": 2762,
+      "sha256": "f261f3f6a7e2d665fcd9534e59cd8ea71d07b7c221dce00d61fa82e581ed6ac0",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/damagenumbers.json",
       "relativeUrl": "files/overrides/config/damagenumbers.json",
-      "size": 135,
-      "sha256": "d3417edfb3e1053af2008f2471d4e6e56c5a05605ef99e8300718e43c9dc0197",
+      "size": 128,
+      "sha256": "f49d2601b19002b8ac582835d90eb5b5353306877e04f35af5bbec88ed4efff4",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/leveltools-common.toml",
       "relativeUrl": "files/overrides/config/leveltools-common.toml",
-      "size": 2023,
-      "sha256": "4703826596be3026adb30a03cdd396e889f0a8f6ecf27d3c3e34f9a814dfb176",
+      "size": 1970,
+      "sha256": "f3825a5923469ef8b8c4081a71f1c038a4fbe467215468e9667c0a4661837765",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/skill-proficiencies.json",
       "relativeUrl": "files/overrides/config/skill-proficiencies.json",
-      "size": 290,
-      "sha256": "54ae8bef5f431a192872a3dae929108c15ec717f81f1a431a574892c880289d3",
+      "size": 278,
+      "sha256": "9bc2af30dc9fb9e93c44d550d9ccddb4ebd11f38f72c56a5d3f05daf744722b6",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/spartan_weaponry_unofficial-common.toml",
       "relativeUrl": "files/overrides/config/spartan_weaponry_unofficial-common.toml",
-      "size": 32928,
-      "sha256": "357bf0e7d6c73e8249ebef8931281ca8902f7044c06ec2988e1e28147c9782dd",
+      "size": 32055,
+      "sha256": "77fbd625d869cd67ef83868f233b5d7f0e1fc952ad08547965ab4d61f24a150d",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/epicknights/weapons.json5",
       "relativeUrl": "files/overrides/config/epicknights/weapons.json5",
-      "size": 10312,
-      "sha256": "4ba6bd02f314566d93d84f8c5314a3b6eb9f9e9af7dc96b1cb2e0652fb36210c",
+      "size": 9903,
+      "sha256": "3426ba3dfd7518bd23dfa080c1b43b4b82757c4d578079416433c296ac6b01d8",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/epicknights/armor.json5",
       "relativeUrl": "files/overrides/config/epicknights/armor.json5",
-      "size": 13207,
-      "sha256": "86242bbe428f7475071d06b78f3896e32a4710a218fd8f5f7d4a9d7d82ecd324",
+      "size": 12672,
+      "sha256": "b6292f16f14747a0f6474c04f305d372f32ec16bcda03c09a9f1f511dd9d9514",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/sophisticatedcore-common.toml",
       "relativeUrl": "files/overrides/config/sophisticatedcore-common.toml",
-      "size": 4415,
-      "sha256": "cec8447a570dee192b96fb2242a88c81695798bcabd839a3a4c22059144a82de",
+      "size": 4411,
+      "sha256": "4d8cbd36750dbad3c910d04e6ea23981a615218fa84f5482eaa9087b42ccd48c",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/lootr-common.toml",
       "relativeUrl": "files/overrides/config/lootr-common.toml",
-      "size": 9039,
-      "sha256": "630b27228dc4868a5afed9918e90d5275fce261f8baab4e1633a26cb823e50e4",
+      "size": 8906,
+      "sha256": "ff6e62267f0187dd80cf228df52aa886054039752433c3155ad44e1cd441fd49",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/createpropulsion-common.toml",
       "relativeUrl": "files/overrides/config/createpropulsion-common.toml",
-      "size": 49983,
-      "sha256": "9f0063aee4dbdb6a024c2d4a6d8445e65c71dca6dcf0742aa6e3ac2759b11cfa",
+      "size": 48262,
+      "sha256": "d8ea6af277cadd56029d8e90af72dab604d11baba8c7070e944194891423c70f",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/create-stuff-additions.toml",
       "relativeUrl": "files/overrides/config/create-stuff-additions.toml",
-      "size": 870,
-      "sha256": "b5ff42df471f1a5332c4b52e2e3895b1065551d6346d0bf3b4984de6e0e4f1ae",
+      "size": 837,
+      "sha256": "f4f437843928c187223718975db2edf6be512aa01c17b221f21d5c4e2be8ebcb",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/cataclysm-common.toml",
       "relativeUrl": "files/overrides/config/cataclysm-common.toml",
-      "size": 30663,
-      "sha256": "74c9b5fecf5f7d001e00b4b0147bdfc73b6a362e4a8e6edf877e49bb2e7fde36",
+      "size": 29412,
+      "sha256": "9894f1f8f80e3b6d5a18a81f341ea14aaea7eed2bf8cb121342e5ee7353a4257",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/quark-common.toml",
       "relativeUrl": "files/overrides/config/quark-common.toml",
-      "size": 85124,
-      "sha256": "8cd284913379d0d9941e65a501f8ea16bcb385d3dafe1300ee9450afc005ce9c",
+      "size": 83108,
+      "sha256": "cd127526c110d5548c32aec18890718956c19b089557784248b969f4eaaf9f31",
       "overwritePolicy": "always"
     },
     {
       "targetPath": "config/create_dragons_plus-common.toml",
       "relativeUrl": "files/overrides/config/create_dragons_plus-common.toml",
-      "size": 1852,
-      "sha256": "eb97134fc70079a5c2442e9c760c2b984f9dd6e0bb1094e2333a09267f5a1129",
+      "size": 1794,
+      "sha256": "50d330ed758f12cfb98b968c52b21ec781514cd15d6e1676573afe842d8e73aa",
       "overwritePolicy": "always"
     }
   ]

@@ -1,0 +1,3 @@
+files/mods/** binary
+files/overrides/** binary
+pack-index.json text eol=lf

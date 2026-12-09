@@ -3,7 +3,7 @@
   "packId": "kirklands-rpg",
   "packName": "Kirklands - RPG Edition",
   "packVersion": "2.0.0",
-  "updatedAtUtc": "2026-12-07T18:04:04Z",
+  "updatedAtUtc": "2026-12-09T05:19:09Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
   "neoforgeInstallerUrl": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -19,15 +19,15 @@
   "launcherDeltaTargetSha256": "0bcea3c1f7f131f9b60183678367209b64b09485b49b0ba845c1454595e757c1",
   "launcherReleaseNotes": "Ahora abre Minecraft directamente siempre por defecto (1 clic + Auto-Login Passkey, sin abrir el Launcher Oficial) y actualiza los mods 100% autom\u00e1ticamente al iniciar.",
   "currentPhase": 1,
-  "currentPhaseName": "Fase 1 \u2014 Era de Andesita",
+  "currentPhaseName": "Fase 1 \u2014 Despertar en Kirklands",
   "discordClientId": "",
   "news": [
     {
       "badge": "F1",
       "badgeColor": "brass",
-      "title": "Fase 1 Activa: Era de Andesita",
-      "summary": "Create base, exploracion de mazmorras y Villa Kirklands. Laton, Nether y Aeronautics se desbloquearan en Fases 2\u20134.",
-      "date": "Fase Actual"
+      "title": "Fase 1: Despertar en Kirklands (Dias 1-3)",
+      "summary": "Nueva temporada balanceada (ritmo 3-5-5 dias): topes de dano PvP y jefes, menus en inventario (/menu), misiones RPG y Create opcional.",
+      "date": "Temporada V2"
     },
     {
       "badge": "NEW",
@@ -1240,9 +1240,9 @@
       "filename": "kirklands_core-1.0.0.jar",
       "url": "",
       "relativeUrl": "files/mods/kirklands_core-1.0.0.jar",
-      "size": 250570,
-      "sha1": "b6e4b5504a78f7c351054e3656477db603f11b0c",
-      "sha256": "5571fe47fe215082b188ff3bc41c7327ce47385c0966aa5c47e41b6e83202aa3",
+      "size": 288133,
+      "sha1": "c4f2cae514a72d956e3df111cd83d836fe5ee0a2",
+      "sha256": "a494c828e72b74134254dac70f4f6b359aa4160e6bd6a18c82e1998c16822f24",
       "source": "repo"
     }
   ],
@@ -1252,7 +1252,7 @@
       "relativeUrl": "files/overrides/config/inventoryprofilesnext/inventoryprofiles.json",
       "size": 182,
       "sha256": "d303dab4de81ccfb359fc05b07945832a7f1d13bd97a39cac41c2b78f39746d4",
-      "overwritePolicy": "if_missing"
+      "overwritePolicy": "always"
     },
     {
       "targetPath": "options.txt",
@@ -1267,6 +1267,104 @@
       "size": 96,
       "sha256": "c8cc4f4f7fb5565feb3968bd296f283db91aebf1bfcdbc00f4d3660833528ff9",
       "overwritePolicy": "if_missing"
+    },
+    {
+      "targetPath": "config/neat-client.toml",
+      "relativeUrl": "files/overrides/config/neat-client.toml",
+      "size": 2828,
+      "sha256": "193257e36263822f138c3075fc2c50fda3d6e9b6b576b7b35d5ac7fda85acf3b",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/damagenumbers.json",
+      "relativeUrl": "files/overrides/config/damagenumbers.json",
+      "size": 135,
+      "sha256": "d3417edfb3e1053af2008f2471d4e6e56c5a05605ef99e8300718e43c9dc0197",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/leveltools-common.toml",
+      "relativeUrl": "files/overrides/config/leveltools-common.toml",
+      "size": 2023,
+      "sha256": "4703826596be3026adb30a03cdd396e889f0a8f6ecf27d3c3e34f9a814dfb176",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/skill-proficiencies.json",
+      "relativeUrl": "files/overrides/config/skill-proficiencies.json",
+      "size": 290,
+      "sha256": "54ae8bef5f431a192872a3dae929108c15ec717f81f1a431a574892c880289d3",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/spartan_weaponry_unofficial-common.toml",
+      "relativeUrl": "files/overrides/config/spartan_weaponry_unofficial-common.toml",
+      "size": 32928,
+      "sha256": "357bf0e7d6c73e8249ebef8931281ca8902f7044c06ec2988e1e28147c9782dd",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/epicknights/weapons.json5",
+      "relativeUrl": "files/overrides/config/epicknights/weapons.json5",
+      "size": 10312,
+      "sha256": "4ba6bd02f314566d93d84f8c5314a3b6eb9f9e9af7dc96b1cb2e0652fb36210c",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/epicknights/armor.json5",
+      "relativeUrl": "files/overrides/config/epicknights/armor.json5",
+      "size": 13207,
+      "sha256": "86242bbe428f7475071d06b78f3896e32a4710a218fd8f5f7d4a9d7d82ecd324",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/sophisticatedcore-common.toml",
+      "relativeUrl": "files/overrides/config/sophisticatedcore-common.toml",
+      "size": 4415,
+      "sha256": "cec8447a570dee192b96fb2242a88c81695798bcabd839a3a4c22059144a82de",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/lootr-common.toml",
+      "relativeUrl": "files/overrides/config/lootr-common.toml",
+      "size": 9039,
+      "sha256": "630b27228dc4868a5afed9918e90d5275fce261f8baab4e1633a26cb823e50e4",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/createpropulsion-common.toml",
+      "relativeUrl": "files/overrides/config/createpropulsion-common.toml",
+      "size": 49983,
+      "sha256": "9f0063aee4dbdb6a024c2d4a6d8445e65c71dca6dcf0742aa6e3ac2759b11cfa",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/create-stuff-additions.toml",
+      "relativeUrl": "files/overrides/config/create-stuff-additions.toml",
+      "size": 870,
+      "sha256": "b5ff42df471f1a5332c4b52e2e3895b1065551d6346d0bf3b4984de6e0e4f1ae",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/cataclysm-common.toml",
+      "relativeUrl": "files/overrides/config/cataclysm-common.toml",
+      "size": 30663,
+      "sha256": "74c9b5fecf5f7d001e00b4b0147bdfc73b6a362e4a8e6edf877e49bb2e7fde36",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/quark-common.toml",
+      "relativeUrl": "files/overrides/config/quark-common.toml",
+      "size": 85124,
+      "sha256": "8cd284913379d0d9941e65a501f8ea16bcb385d3dafe1300ee9450afc005ce9c",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/create_dragons_plus-common.toml",
+      "relativeUrl": "files/overrides/config/create_dragons_plus-common.toml",
+      "size": 1852,
+      "sha256": "eb97134fc70079a5c2442e9c760c2b984f9dd6e0bb1094e2333a09267f5a1129",
+      "overwritePolicy": "always"
     }
   ]
 }

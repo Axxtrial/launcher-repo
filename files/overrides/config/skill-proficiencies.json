@@ -1,0 +1,12 @@
+{
+  "combatDamageMaxBonus": 0.25,
+  "attackSpeedMaxReduction": 0.2,
+  "miningSpeedMaxBonus": 0.4,
+  "xpRateMultiplier": 0.75,
+  "luckLevelsPerBonus": 34,
+  "extendedLevels": false,
+  "extendedMaxLevel": 999,
+  "showXpHudBar": true,
+  "hudShiftAmount": 7,
+  "hudBarYOffset": 0
+}

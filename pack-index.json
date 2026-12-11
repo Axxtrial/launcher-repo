@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "packId": "kirklands-rpg",
   "packName": "Kirklands - RPG Edition",
-  "packVersion": "2.0.0",
-  "updatedAtUtc": "2026-12-09T06:33:25Z",
+  "packVersion": "2.1.0",
+  "updatedAtUtc": "2026-12-11T04:02:46Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
   "neoforgeInstallerUrl": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
@@ -17,9 +17,9 @@
   "launcherDeltaUrl": "https://github.com/Axxtrial/launcher-repo/releases/download/v2.0.1/KirklandsLauncher.kld",
   "launcherDeltaBaseSha256": "1f9752460b54be4e63173c4d8d2854940bbeaad1505b271f1f7ea8c59a29dd59",
   "launcherDeltaTargetSha256": "0bcea3c1f7f131f9b60183678367209b64b09485b49b0ba845c1454595e757c1",
-  "launcherReleaseNotes": "Ahora abre Minecraft directamente siempre por defecto (1 clic + Auto-Login Passkey, sin abrir el Launcher Oficial) y actualiza los mods 100% autom\u00e1ticamente al iniciar.",
-  "currentPhase": 1,
-  "currentPhaseName": "Fase 1 \u2014 Despertar en Kirklands",
+  "launcherReleaseNotes": "Ahora abre Minecraft directamente siempre por defecto (1 clic + Auto-Login Passkey, sin abrir el Launcher Oficial) y actualiza los mods 100% automáticamente al iniciar.",
+  "currentPhase": 4,
+  "currentPhaseName": "Sin Fases — Todo Desbloqueado",
   "discordClientId": "",
   "news": [
     {
@@ -1240,10 +1240,40 @@
       "filename": "kirklands_core-1.0.0.jar",
       "url": "",
       "relativeUrl": "files/mods/kirklands_core-1.0.0.jar",
-      "size": 295364,
-      "sha1": "3ceabff6cfdf22863a7da6a46b42b76ac2be2d7f",
-      "sha256": "56be99dede60220294589d6563008e219cd03bca82db7904e3e5356fa77491c4",
+      "size": 309348,
+      "sha1": "b998d7af619e38d11e4809898539c12304331668",
+      "sha256": "a456b2372b1b05724c3016c6f79736badb1c66e16aaa07addb8abcf140be3dfb",
       "source": "repo"
+    },
+    {
+      "id": "immersive-aircraft",
+      "filename": "immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/xO17G766/immersive_aircraft-neoforge-1.7.0%2B1.21.1.jar",
+      "relativeUrl": "",
+      "size": 2543237,
+      "sha1": "5cf33cd634a88ec5728668bf13421645f11fbbe4",
+      "sha256": "27c8e60eb1b86eeb12ab916af0d057a08cb64df5cc4a38616a370b42c00a311d",
+      "source": "modrinth"
+    },
+    {
+      "id": "man-of-many-planes",
+      "filename": "man_of_many_planes-0.2.3+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/9qdTHi0q/versions/cQxBmeEC/man_of_many_planes-0.2.3%2B1.21.1-neoforge.jar",
+      "relativeUrl": "",
+      "size": 514998,
+      "sha1": "cb431d02a6e2619e6644e8e980cedf1e98400c64",
+      "sha256": "1d38611a0830fef982dd1718e50a7b820329c1ab49e4dec1492a359758a2f622",
+      "source": "modrinth"
+    },
+    {
+      "id": "create-man-of-many-planes",
+      "filename": "create-man-of-many-planes-1.1.jar",
+      "url": "https://cdn.modrinth.com/data/F4Rdk2PX/versions/7nmQy8tH/create-man-of-many-planes-1.1.jar",
+      "relativeUrl": "",
+      "size": 1922678,
+      "sha1": "a0629ebc804090f5a76929fee300789138f12f18",
+      "sha256": "6d573302a3e1a15afb6498fc1779140ca9cf3bc3f92e63203f12fdeb5cb8eed6",
+      "source": "modrinth"
     }
   ],
   "overrides": [
@@ -1364,6 +1394,34 @@
       "relativeUrl": "files/overrides/config/create_dragons_plus-common.toml",
       "size": 1794,
       "sha256": "50d330ed758f12cfb98b968c52b21ec781514cd15d6e1676573afe842d8e73aa",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/carryon-common.toml",
+      "relativeUrl": "files/overrides/config/carryon-common.toml",
+      "size": 9699,
+      "sha256": "d080c6056ad7bf2349e981265c6c9aa16e0b80fd8a22b1badd2b7e9e286485fe",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/xaero/minimap/profiles/default.cfg",
+      "relativeUrl": "files/overrides/config/xaero/minimap/profiles/default.cfg",
+      "size": 3824,
+      "sha256": "8675f3562ce41c3a5f6aa01fb5bad97715fa57781e92aa0d4611f0783dc3349c",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/xaero/world-map/profiles/default.cfg",
+      "relativeUrl": "files/overrides/config/xaero/world-map/profiles/default.cfg",
+      "size": 1617,
+      "sha256": "a27258721aac7e20a30bfbdfb15cd0ac39bf08f644c795fe35e54e9ea92a0b93",
+      "overwritePolicy": "always"
+    },
+    {
+      "targetPath": "config/xaero/minimap/default_radar_categories_client.json",
+      "relativeUrl": "files/overrides/config/xaero/minimap/default_radar_categories_client.json",
+      "size": 5564,
+      "sha256": "5d8aa1fd5bd7695813f76f83d5660a1219beccc6aec8fe04c1ef875523627584",
       "overwritePolicy": "always"
     }
   ]
